@@ -1,0 +1,2 @@
+# Mozilontopxgluttony
+Script trade freeze
